@@ -1780,6 +1780,7 @@ local presets = {
       93424, -- Sparks of War: Zul'Aman
       93425, -- Sparks of War: Harandar
       93426, -- Sparks of War: Voidstorm
+      96808, -- Sparks of War: The Coiled Isle
     },
     reset = "weekly",
     persists = false,
