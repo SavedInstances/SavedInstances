@@ -1445,10 +1445,13 @@ local presets = {
       93013, -- Special Assignment: Push Back the Light
       93244, -- Special Assignment: Agents of the Shield
       93438, -- Special Assignment: Precision Excision
+      95921, -- Special Assignment: Demand and Supply (Coiled Isle)
+      95922, -- Special Assignment: Face the Swarm (Coiled Isle)
+      96307, -- Special Assignment: Wraith Wrath (Coiled Isle)
     },
     reset = "weekly",
     persists = false,
-    threshold = 2,
+    threshold = 3,
     progress = true,
     onlyOnOrCompleted = true,
   },
