@@ -1424,6 +1424,7 @@ local presets = {
       94457, -- Midnight: Battlegrounds
       95842, -- Midnight: Void Assaults
       95843, -- Midnight: Ritual Sites
+      98172, -- Trailing Xal'atath
     },
     reset = "weekly",
     persists = false,

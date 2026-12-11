@@ -661,6 +661,7 @@ local QuestExceptions = {
   [94457] = "Weekly", -- Midnight: Battlegrounds
   [95842] = "Weekly", -- Midnight: Void Assaults
   [95843] = "Weekly", -- Midnight: Ritual Sites
+  [98172] = "Weekly", -- Trailing Xal'atath
   -- Special Assignments
   [91390] = "Weekly", -- Special Assignment: What Remains of a Temple Broken
   [91796] = "Weekly", -- Special Assignment: Ours Once More!
