@@ -661,7 +661,6 @@ local QuestExceptions = {
   [94457] = "Weekly", -- Midnight: Battlegrounds
   [95842] = "Weekly", -- Midnight: Void Assaults
   [95843] = "Weekly", -- Midnight: Ritual Sites
-  [98172] = "Weekly", -- Trailing Xal'atath
   -- Special Assignments
   [91390] = "Weekly", -- Special Assignment: What Remains of a Temple Broken
   [91796] = "Weekly", -- Special Assignment: Ours Once More!
@@ -710,6 +709,7 @@ local QuestExceptions = {
   [94386] = "Weekly", -- Void Assaults: Zul'Aman
   [96995] = "Weekly", -- The Coiled Isle: Turn Back the Surge
   [95520] = "Weekly", -- The Coiled Isle: Purging the Vaults
+  [98172] = "Weekly", -- Trailing Xal'atath
 
   -- General
   -- Darkmoon Faire
