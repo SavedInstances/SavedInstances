@@ -1424,7 +1424,6 @@ local presets = {
       94457, -- Midnight: Battlegrounds
       95842, -- Midnight: Void Assaults
       95843, -- Midnight: Ritual Sites
-      98172, -- Trailing Xal'atath
     },
     reset = "weekly",
     persists = false,
@@ -1924,6 +1923,17 @@ local presets = {
     index = 23,
     name = L["Turn Back the Surge"],
     questID = 96995, -- The Coiled Isle: Turn Back the Surge
+    reset = "weekly",
+    persists = false,
+    fullObjective = false,
+  },
+  -- Trailing Xal'atath
+  ["mn-trailing-xalatath"] = {
+    type = "single",
+    expansion = 11,
+    index = 24,
+    name = L["Trailing Xal'atath"],
+    questID = 98172,
     reset = "weekly",
     persists = false,
     fullObjective = false,
